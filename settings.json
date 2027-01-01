@@ -1,0 +1,17 @@
+{
+  "repo":"mmkeshavarzz/v2ray-configs",
+  "branch":"main",
+  "title":"MMK Pulse",
+  "brand":"@mmkeshavarzz",
+  "support":"https://t.me/mmkeshavarzz",
+  "website":"https://mmkeshavarzz.github.io/v2ray-configs/",
+  "template":"{flag} {country} • {ms}ms | {brand} • {id}",
+  "interval":1,
+  "fast_ms":800,
+  "max_tests":120,
+  "workers":5,
+  "services":true,
+  "operators":{"mci":"همراه اول","mtn":"ایرانسل","rightel":"رایتل","tci":"مخابرات","shatel":"شاتل","asiatech":"آسیاتک","other":"سایر شبکه‌های ایران"},
+  "light":["https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt"],
+  "heavy":["https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt"]
+}
