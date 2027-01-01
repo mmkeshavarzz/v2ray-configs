@@ -2,7 +2,8 @@ name: Update V2Ray Sub
 
 on:
   schedule:
-    - cron: '*/15 * * * *'  # هر یک ساعت راس دقیقه 00 اجرا می‌شود
+    # 🔧 هر ۱ ساعت راس دقیقه 00 اجرا می‌شود (قبلاً اشتباهاً */15 بود)
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -14,9 +15,9 @@ jobs:
 
     steps:
       - name: Checkout Repository 🛎️
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
-      - name: Install Xray Core (Direct & Fast) ⚡
+      - name: Install Xray Core ⚡
         run: |
           curl -sL https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip -o xray.zip
           sudo unzip -o xray.zip xray -d /usr/local/bin/
@@ -25,42 +26,27 @@ jobs:
           xray version
 
       - name: Set up Python 🐍
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.11'
 
       - name: Install dependencies 📦
         run: |
           python -m pip install --upgrade pip
           pip install requests urllib3
 
-      - name: Prepare Folders and Files 📄
-        run: |
-          mkdir -p protocols countries scripts
-          touch sub.txt top100.txt top10.txt
-
-      - name: Run Modular Scraper Engine 👾
+      - name: Run Anti-Zombie Engine v2 👾
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHANNEL_ID: ${{ secrets.TG_CHANNEL_ID }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: |
-          # هوشمند: اجرای پایپ‌لاین ماژولار (با پشتیبانی از هر دو نام build.py یا pipeline.py)
-          if [ -f "scripts/pipeline.py" ]; then
-            python scripts/pipeline.py
-          elif [ -f "scripts/build.py" ]; then
-            python scripts/build.py
-          elif [ -f "scraper.py" ]; then
-            python scraper.py
-          else
-            echo "❌ No runnable script found in scripts/!" && exit 1
-          fi
+        run: python scripts/pipeline.py
 
       - name: Commit and push changes 🚀
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add top100.txt top10.txt sub.txt protocols/ countries/
-          git diff --staged --quiet || (git commit -m "🤖 Auto-update modular configs: $(date +'%Y-%m-%d %H:%M')" && git pull --rebase origin main && git push)
+          git add top100.txt top10.txt sub.txt index.json health.json protocols/ countries/
+          git diff --staged --quiet || (git commit -m "🤖 Auto-update verified configs: $(date +'%Y-%m-%d %H:%M UTC')" && git pull --rebase origin main && git push)
