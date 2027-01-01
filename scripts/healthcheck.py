@@ -260,17 +260,86 @@ def _config_accepted(xray: str, config: dict, directory: str) -> bool:
             os.remove(path)
 
 
+# 🔧 شمارنده برای چاپ فقط ۳ خطای اول Xray (تا لاگ گیت‌هاب شلوغ نشود)
+# اگر خواستی خطاهای بیشتری ببینی عدد 3 را بزرگ‌تر کن
+_XRAY_DEBUG_LIMIT = 3
+_xray_debug_printed = 0
+
+
+def _build_config(batch: list[dict], ports: list[int]) -> dict:
+    # ✅ اضافه کردن "settings": {} به blackhole برای سازگاری با نسخه‌های جدید Xray
+    inbounds, outbounds, rules = [], [{"tag": "block", "protocol": "blackhole", "settings": {}}], []
+    for i, node in enumerate(batch):
+        in_tag, out_tag = f"in-{i}", f"out-{i}"
+        inbounds.append({"tag": in_tag, "listen": "127.0.0.1", "port": ports[i], "protocol": "http", "settings": {}})
+        outbounds.append(_node_to_outbound(node, out_tag))
+        rules.append({"type": "field", "inboundTag": [in_tag], "outboundTag": out_tag})
+    rules.append({"type": "field", "network": "tcp,udp", "outboundTag": "block"})
+    return {"log": {"loglevel": "error"}, "inbounds": inbounds, "outbounds": outbounds, "routing": {"rules": rules}}
+
+
+def _reserve_ports(count: int) -> list[int]:
+    holders = []
+    try:
+        for _ in range(count):
+            s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+            s.bind(("127.0.0.1", 0))
+            holders.append(s)
+        return [s.getsockname()[1] for s in holders]
+    finally:
+        for s in holders:
+            s.close()
+
+
+def _config_accepted(xray: str, config: dict, directory: str) -> bool:
+    global _xray_debug_printed
+    path = os.path.join(directory, "validate.json")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(config, f)
+    try:
+        # ✅ به جای DEVNULL، خروجی خطا را می‌گیریم تا بفهمیم Xray به چه چیزی گیر می‌دهد
+        res = subprocess.run(
+            [xray, "run", "-test", "-c", path],
+            capture_output=True,
+            text=True,
+            timeout=30,
+        )
+        if res.returncode == 0:
+            return True
+
+        # چاپ ۳ خطای اولِ Xray برای دیباگ سریع
+        if _xray_debug_printed < _XRAY_DEBUG_LIMIT:
+            _xray_debug_printed += 1
+            err_text = (res.stderr or res.stdout or "No output").strip()
+            print(f"❌ [Xray Reject #{_xray_debug_printed}] code={res.returncode} | {err_text[:400]}")
+        return False
+    except Exception as e:
+        if _xray_debug_printed < _XRAY_DEBUG_LIMIT:
+            _xray_debug_printed += 1
+            print(f"💥 [Xray Exec Error #{_xray_debug_printed}] {type(e).__name__}: {e}")
+        return False
+    finally:
+        if os.path.exists(path):
+            os.remove(path)
+
+
 def validate_nodes(xray: str, nodes: list[dict], directory: str) -> tuple[list[dict], list[dict]]:
     """جدا کردن کانفیگ‌هایی که سینتکسشان مورد تایید Xray است با جستجوی دودویی سریع"""
+    global _xray_debug_printed
+
     def recurse(group: list[dict]) -> tuple[list[dict], list[dict]]:
+        global _xray_debug_printed
         if not group:
             return [], []
         try:
             cfg = _build_config(group, list(range(21080, 21080 + len(group))))
             if _config_accepted(xray, cfg, directory):
                 return group, []
-        except Exception:
-            pass
+        except Exception as e:
+            # ✅ دیگر خطای پایتون را بی‌صدا قورت نمی‌دهیم
+            if _xray_debug_printed < _XRAY_DEBUG_LIMIT:
+                _xray_debug_printed += 1
+                print(f"💥 [Build Config Error #{_xray_debug_printed}] {type(e).__name__}: {e}")
         if len(group) == 1:
             return [], group
         mid = len(group) // 2
