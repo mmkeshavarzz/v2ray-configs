@@ -48,5 +48,14 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add top100.txt top10.txt sub.txt index.json health.json protocols/ countries/
+
+          # 🔧 لیست فایل‌ها و پوشه‌های خروجی؛ هر خروجی جدیدی اضافه کردی اسمش را اینجا بنویس
+          TARGETS="top100.txt top10.txt sub.txt index.json health.json protocols countries"
+          for item in $TARGETS; do
+            if [ -e "$item" ]; then
+              git add "$item"
+            fi
+          done
+
+          # فقط اگر تغییری استیج شده بود کامیت و پوش انجام بده
           git diff --staged --quiet || (git commit -m "🤖 Auto-update verified configs: $(date +'%Y-%m-%d %H:%M UTC')" && git pull --rebase origin main && git push)
