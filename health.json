@@ -1,0 +1,15 @@
+{
+ "at": 1798843639,
+ "status": "ok",
+ "stats": {
+  "sources_ok": 2,
+  "unsupported_or_invalid": 1756,
+  "duplicates": 69,
+  "unique": 2340,
+  "tested": 120,
+  "TimeoutError": 19,
+  "converted": 73
+ },
+ "verified": 101,
+ "version": "0.1.1"
+}
