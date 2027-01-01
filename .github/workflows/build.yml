@@ -1,0 +1,58 @@
+name: Pulse 0.1.1
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    branches: [main]
+    paths: ['reports/*.json','settings.json']
+permissions:
+  contents: write
+concurrency:
+  group: pulse-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt && python -m unittest -v
+      # تغییر نسخهٔ هسته فقط پس از آزمایش
+      - name: Install Xray
+        run: |
+          base=https://github.com/XTLS/Xray-core/releases/download/v25.3.6
+          file=Xray-linux-64.zip
+          curl -fsSL --retry 3 "$base/$file" -o "$file"
+          curl -fsSL --retry 3 "$base/$file.dgst" -o /tmp/check
+          grep -iq "$(sha256sum "$file" | cut -d' ' -f1)" /tmp/check
+          unzip -p "$file" xray > /tmp/xray
+          sudo install /tmp/xray /usr/local/bin/xray
+          xray version
+      - name: GeoIP local database
+        continue-on-error: true
+        run: curl -fsSL --retry 2 https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-Country.mmdb -o /tmp/country && mv /tmp/country Country.mmdb
+      - id: check
+        name: Test and export
+        run: |
+          rc=0
+          python build.py || rc=$?
+          if [ "$rc" != 0 ] && [ "$rc" != 2 ]; then exit "$rc"; fi
+          echo "result=$rc" >> "$GITHUB_OUTPUT"
+      - name: Publish generated files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'Pulse Bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- index.json health.json state.json top10.txt top100.txt sub.txt */configs.txt */configs_base64.txt verified/clash.yaml verified/singbox.json
+          git commit -m 'Pulse • refresh verified results'
+          gh auth setup-git
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - if: steps.check.outputs.result == '2'
+        run: echo 'No verified nodes. Empty lists published.'; exit 1
