@@ -1,5 +1,5 @@
 {
- "at": 1798843639,
+ "at": 1798860843,
  "groups": {
   "top10": {
    "count": 10,
@@ -17,7 +17,7 @@
    "raw": "iran/configs.txt"
   },
   "fast": {
-   "count": 85,
+   "count": 84,
    "path": "fast/configs_base64.txt",
    "raw": "fast/configs.txt"
   },
@@ -27,7 +27,7 @@
    "raw": "stable/configs.txt"
   },
   "secure": {
-   "count": 21,
+   "count": 15,
    "path": "secure/configs_base64.txt",
    "raw": "secure/configs.txt"
   },
@@ -42,22 +42,22 @@
    "raw": "meta/configs.txt"
   },
   "verified": {
-   "count": 101,
+   "count": 107,
    "path": "verified/configs_base64.txt",
    "raw": "verified/configs.txt"
   },
   "all": {
-   "count": 101,
+   "count": 107,
    "path": "all/configs_base64.txt",
    "raw": "all/configs.txt"
   },
   "light": {
-   "count": 51,
+   "count": 58,
    "path": "light/configs_base64.txt",
    "raw": "light/configs.txt"
   },
   "heavy": {
-   "count": 101,
+   "count": 107,
    "path": "heavy/configs_base64.txt",
    "raw": "heavy/configs.txt"
   },
@@ -99,11 +99,11 @@
  },
  "rows": [
   {
-   "id": "b495e4b4862dbf5eaff7d4c6",
-   "protocol": "vmess",
+   "id": "f785d2ab14ced35f6ad78b73",
+   "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 51,
+   "runner": 49,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -112,7 +112,7 @@
     "all",
     "fast",
     "heavy",
-    "secure",
+    "light",
     "top10",
     "top100",
     "verified"
@@ -123,56 +123,16 @@
    "protocol": "vmess",
    "country": "US",
    "entry": "US",
-   "runner": 59,
+   "runner": 60,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
     "heavy",
     "secure",
-    "top10",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "19e93368c07e29294feed8e4",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 107,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
-    "top10",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "21d2e3d3d63cb4a3a1103abb",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 115,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
     "top10",
     "top100",
     "verified"
@@ -183,11 +143,11 @@
    "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 119,
+   "runner": 118,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -198,15 +158,53 @@
    ]
   },
   {
-   "id": "56f2da36d3d6a50d76c54f52",
+   "id": "ddf376e7fd24f22b7d765fee",
    "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 120,
+   "runner": 125,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top10",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "c6539e0a675d502e68cfddf4",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 125,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top10",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "0f926aed6f2e37c66de9bcfe",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 128,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -218,15 +216,15 @@
    ]
   },
   {
-   "id": "ddf376e7fd24f22b7d765fee",
+   "id": "9eb4da8c1ea47e0d289c7db0",
    "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 122,
+   "runner": 128,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -241,11 +239,11 @@
    "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 128,
+   "runner": 131,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -257,47 +255,7 @@
    ]
   },
   {
-   "id": "c6539e0a675d502e68cfddf4",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 128,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top10",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "0e352deac4f866d7def1363b",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 129,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
-    "top10",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "a055ac2bc52d1da373618cf2",
+   "id": "a4f1cbd828cb4a207d8ea7ac",
    "protocol": "vless",
    "country": "US",
    "entry": "US",
@@ -311,44 +269,27 @@
     "fast",
     "heavy",
     "light",
+    "top10",
     "top100",
     "verified"
    ]
   },
   {
-   "id": "fd9642091a161cf040a18bdc",
+   "id": "a055ac2bc52d1da373618cf2",
    "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 135,
+   "runner": 138,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
     "heavy",
     "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "9eb4da8c1ea47e0d289c7db0",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 139,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
+    "top10",
     "top100",
     "verified"
    ]
@@ -358,514 +299,25 @@
    "protocol": "vless",
    "country": "US",
    "entry": "US",
+   "runner": 139,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "188a38d47123681c86b09389",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
    "runner": 141,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "92411e62e9d9e12a4c782fa2",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 143,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "0f926aed6f2e37c66de9bcfe",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 149,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "9f6345420e2c67c8b146f121",
-   "protocol": "vless",
-   "country": "SC",
-   "entry": "SC",
-   "runner": 150,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "aa9a1ba66133d2313158b1f0",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 150,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "31ada399d87b66f976cbe546",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 174,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "0042a767859d2255af25708f",
-   "protocol": "vmess",
-   "country": "CA",
-   "entry": "CA",
-   "runner": 182,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "ce0c2f4bf9dfe7c8b85d1bf9",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 201,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "d44613c8d7aaad2d1d12dc04",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 212,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "6381a9924a5eb7496528bf29",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 215,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "266f2da615598bcda8061cda",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 217,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "0830561db323b78246eda53e",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 231,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "5f98b9522c6041c3bc3c0256",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "XX",
-   "runner": 239,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "secure",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "e2d2840c190a3ec39cfb5e2a",
-   "protocol": "vless",
-   "country": "CA",
-   "entry": "CA",
-   "runner": 242,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "ca8bb68c1f338b70f8901ac8",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 243,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "6db6622f541437da332191ff",
-   "protocol": "vless",
-   "country": "CA",
-   "entry": "CA",
-   "runner": 246,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "dae1909d78253ec18221d55b",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 248,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "c5aa9bd1ec643e2cb98fdf01",
-   "protocol": "vless",
-   "country": "CA",
-   "entry": "CA",
-   "runner": 250,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "4842230912233c2d495c5ed9",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 255,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "3f0a83fc62edac5668675751",
-   "protocol": "vless",
-   "country": "IL",
-   "entry": "IL",
-   "runner": 262,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "1194e0d3bdca7e5c5db06102",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 266,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "88023e69e6e16a39d30e96b7",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 297,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "64ff9df8be17451021a2d423",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 304,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "ffca2daa2d86933c53c1d6fe",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 321,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "46018274ba1af4c07c4c3068",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 325,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "5df71f65027c5921abc735ce",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 331,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "c2321107172b83509abb83e0",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "US",
-   "runner": 332,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "d6cd7397ca21fb9da7ce5bfc",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 347,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -884,7 +336,100 @@
    "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 348,
+   "runner": 142,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "0830561db323b78246eda53e",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 142,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "9f6345420e2c67c8b146f121",
+   "protocol": "vless",
+   "country": "SC",
+   "entry": "SC",
+   "runner": 144,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "75569f118b513fd74058391b",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 144,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "88023e69e6e16a39d30e96b7",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 145,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "f6c4de06de7d06cdf39f8631",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 148,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -899,47 +444,125 @@
    ]
   },
   {
-   "id": "7bae92fac5cf3319be9928b9",
+   "id": "21d2e3d3d63cb4a3a1103abb",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 150,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "31ada399d87b66f976cbe546",
+   "protocol": "vmess",
+   "country": "US",
+   "entry": "US",
+   "runner": 175,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "0042a767859d2255af25708f",
+   "protocol": "vmess",
+   "country": "CA",
+   "entry": "CA",
+   "runner": 184,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "ce0c2f4bf9dfe7c8b85d1bf9",
+   "protocol": "vmess",
+   "country": "US",
+   "entry": "US",
+   "runner": 201,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "3b6bc8c5e395d0d962221e89",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 211,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "d44613c8d7aaad2d1d12dc04",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 227,
+   "iran": {},
+   "streak": 0,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "e8ffb8f313296842a82fd38d",
    "protocol": "vmess",
    "country": "US",
    "entry": "XX",
-   "runner": 361,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "f5f9f389a6c5fdd0957b90e0",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 364,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "4b24252bdc3727f122f560d7",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 366,
+   "runner": 243,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -954,34 +577,15 @@
    ]
   },
   {
-   "id": "bad9d6421280208a49b91769",
+   "id": "e2d2840c190a3ec39cfb5e2a",
    "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 371,
+   "country": "CA",
+   "entry": "CA",
+   "runner": 245,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "6a26540eea6bda2c88e03e81",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 377,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -991,11 +595,236 @@
    ]
   },
   {
-   "id": "e5aabdf5dda04b615ae60d3d",
+   "id": "ca8bb68c1f338b70f8901ac8",
    "protocol": "vmess",
    "country": "US",
    "entry": "US",
-   "runner": 387,
+   "runner": 246,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "c5aa9bd1ec643e2cb98fdf01",
+   "protocol": "vless",
+   "country": "CA",
+   "entry": "CA",
+   "runner": 248,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "6db6622f541437da332191ff",
+   "protocol": "vless",
+   "country": "CA",
+   "entry": "CA",
+   "runner": 251,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "1194e0d3bdca7e5c5db06102",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 254,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "2400ff75af97c39355ae0145",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 256,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "8a1f56426e88da075dc3de02",
+   "protocol": "vmess",
+   "country": "US",
+   "entry": "US",
+   "runner": 266,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "3f0a83fc62edac5668675751",
+   "protocol": "vless",
+   "country": "IL",
+   "entry": "IL",
+   "runner": 268,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "ee90f35c1baca0a480b59501",
+   "protocol": "vmess",
+   "country": "US",
+   "entry": "XX",
+   "runner": 270,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "5f98b9522c6041c3bc3c0256",
+   "protocol": "vmess",
+   "country": "US",
+   "entry": "XX",
+   "runner": 275,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "967b5a8a9875e9fab1d9653d",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 325,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "46018274ba1af4c07c4c3068",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 330,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "5df71f65027c5921abc735ce",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 332,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "c6b09a22eeb0d82cbedb455b",
+   "protocol": "vmess",
+   "country": "US",
+   "entry": "US",
+   "runner": 336,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1010,15 +839,126 @@
    ]
   },
   {
+   "id": "4b24252bdc3727f122f560d7",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 365,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "d6cd7397ca21fb9da7ce5bfc",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 373,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "6a26540eea6bda2c88e03e81",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 374,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "e5aabdf5dda04b615ae60d3d",
+   "protocol": "vmess",
+   "country": "US",
+   "entry": "US",
+   "runner": 381,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "d6b1a944e2b05186b1093991",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 383,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "bbf989a7079251ef5622c91f",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 386,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
    "id": "4584967b31efca99d26eef9d",
    "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 389,
+   "runner": 390,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -1028,11 +968,49 @@
    ]
   },
   {
-   "id": "069b555e516bff29da914aff",
+   "id": "4842230912233c2d495c5ed9",
+   "protocol": "vmess",
+   "country": "US",
+   "entry": "US",
+   "runner": 395,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "6d3bdfd9fc7967ac50714452",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "XX",
+   "runner": 396,
+   "iran": {},
+   "streak": 0,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "f7c3a3854583374b37cc6982",
    "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 410,
+   "runner": 400,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1046,49 +1024,67 @@
    ]
   },
   {
-   "id": "704db17d3557f601891a054f",
-   "protocol": "vmess",
+   "id": "bad9d6421280208a49b91769",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 403,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "5dc8de39b030285baf14b3be",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 435,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "bcc15bef92fe85a66d8f63de",
+   "protocol": "vless",
    "country": "JP",
    "entry": "JP",
-   "runner": 424,
+   "runner": 470,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
     "heavy",
-    "light",
     "top100",
     "verified"
    ]
   },
   {
-   "id": "0b5dce508e086de6d2ac3182",
-   "protocol": "vless",
-   "country": "CA",
-   "entry": "CA",
-   "runner": 446,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "09b6f225de75f3eb40e9cd98",
+   "id": "b44b710bd136475cc146aaf5",
    "protocol": "vless",
    "country": "PL",
    "entry": "NL",
-   "runner": 455,
+   "runner": 501,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1107,11 +1103,11 @@
    "protocol": "vless",
    "country": "US",
    "entry": "US",
-   "runner": 484,
+   "runner": 506,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -1121,48 +1117,11 @@
    ]
   },
   {
-   "id": "bcc15bef92fe85a66d8f63de",
+   "id": "a3963f49fed85dab5f60e7bb",
    "protocol": "vless",
-   "country": "JP",
-   "entry": "JP",
-   "runner": 518,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "d272479dbb32100c267f1746",
-   "protocol": "vless",
-   "country": "DE",
+   "country": "US",
    "entry": "US",
-   "runner": 544,
-   "iran": {},
-   "streak": 0,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "5efc4240703a5a9d2c8b1565",
-   "protocol": "vmess",
-   "country": "GB",
-   "entry": "GB",
-   "runner": 573,
+   "runner": 530,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1171,7 +1130,24 @@
     "all",
     "fast",
     "heavy",
-    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "7693ca4414a6f84b288dc7a0",
+   "protocol": "vless",
+   "country": "NL",
+   "entry": "NL",
+   "runner": 567,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
     "top100",
     "verified"
    ]
@@ -1181,67 +1157,11 @@
    "protocol": "vless",
    "country": "GB",
    "entry": "GB",
-   "runner": 575,
+   "runner": 572,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "0b4075a5509ff427a7c4b33d",
-   "protocol": "vless",
-   "country": "KR",
-   "entry": "KR",
-   "runner": 588,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "577a594628db44016402b4ae",
-   "protocol": "vless",
-   "country": "HK",
-   "entry": "HK",
-   "runner": 591,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "4e6b85e5a4758728c3466df8",
-   "protocol": "vless",
-   "country": "CO",
-   "entry": "CO",
-   "runner": 592,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -1255,11 +1175,11 @@
    "protocol": "vmess",
    "country": "NL",
    "entry": "NL",
-   "runner": 594,
+   "runner": 585,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -1270,48 +1190,30 @@
    ]
   },
   {
-   "id": "0ca91a14826b8bb08bea4aff",
+   "id": "577a594628db44016402b4ae",
    "protocol": "vless",
-   "country": "NL",
-   "entry": "NL",
-   "runner": 598,
+   "country": "HK",
+   "entry": "HK",
+   "runner": 590,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
     "heavy",
+    "light",
     "top100",
     "verified"
    ]
   },
   {
-   "id": "2f2af7eee4033b3d331f9a13",
-   "protocol": "vmess",
-   "country": "CO",
-   "entry": "CO",
-   "runner": 607,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "cb5351bc4aa8521db2b1c6fb",
-   "protocol": "vmess",
+   "id": "487966749c52ff43251291ae",
+   "protocol": "vless",
    "country": "DE",
    "entry": "DE",
-   "runner": 611,
+   "runner": 609,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1320,7 +1222,6 @@
     "all",
     "fast",
     "heavy",
-    "secure",
     "top100",
     "verified"
    ]
@@ -1330,34 +1231,15 @@
    "protocol": "vless",
    "country": "DE",
    "entry": "DE",
-   "runner": 615,
+   "runner": 612,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
     "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "0e5a9d2b4628899df11be35d",
-   "protocol": "vmess",
-   "country": "DE",
-   "entry": "DE",
-   "runner": 619,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "secure",
     "top100",
     "verified"
    ]
@@ -1367,11 +1249,29 @@
    "protocol": "vless",
    "country": "NL",
    "entry": "NL",
-   "runner": 624,
+   "runner": 623,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "4b56ecdbea9c701d969f98aa",
+   "protocol": "vless",
+   "country": "NL",
+   "entry": "NL",
+   "runner": 632,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -1385,11 +1285,11 @@
    "protocol": "vless",
    "country": "ES",
    "entry": "ES",
-   "runner": 625,
+   "runner": 636,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -1399,39 +1299,38 @@
    ]
   },
   {
-   "id": "d73fd44dce32c3f5dbba8430",
+   "id": "62476b5e7caa97be729bb75c",
+   "protocol": "vless",
+   "country": "JP",
+   "entry": "XX",
+   "runner": 638,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "1ebe87aae9c346fda412f1dd",
    "protocol": "vless",
    "country": "FR",
    "entry": "FR",
-   "runner": 626,
+   "runner": 649,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
     "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "4b56ecdbea9c701d969f98aa",
-   "protocol": "vless",
-   "country": "NL",
-   "entry": "NL",
-   "runner": 629,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
     "top100",
     "verified"
    ]
@@ -1441,11 +1340,11 @@
    "protocol": "vmess",
    "country": "KH",
    "entry": "KH",
-   "runner": 637,
+   "runner": 650,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -1456,51 +1355,15 @@
    ]
   },
   {
-   "id": "1ebe87aae9c346fda412f1dd",
-   "protocol": "vless",
-   "country": "FR",
-   "entry": "FR",
-   "runner": 656,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "737f6721a7b443b1091075b9",
-   "protocol": "vless",
-   "country": "FR",
-   "entry": "FR",
-   "runner": 657,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
    "id": "1580a534ce578a10ac10ef1f",
    "protocol": "vless",
    "country": "GB",
    "entry": "GB",
-   "runner": 662,
+   "runner": 651,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -1514,90 +1377,15 @@
    "protocol": "vless",
    "country": "DE",
    "entry": "GB",
-   "runner": 663,
+   "runner": 662,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
     "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "c0f548cf8c5a85f80b82a586",
-   "protocol": "vless",
-   "country": "PL",
-   "entry": "PL",
-   "runner": 669,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "3b34029e81e2c15f521dd929",
-   "protocol": "vless",
-   "country": "CH",
-   "entry": "CH",
-   "runner": 680,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "776b7a521fcfd8c2f05539b1",
-   "protocol": "vless",
-   "country": "PL",
-   "entry": "PL",
-   "runner": 687,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "8ccea288d9aa36875960e88f",
-   "protocol": "vless",
-   "country": "CH",
-   "entry": "CH",
-   "runner": 704,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "fast",
-    "heavy",
-    "light",
     "top100",
     "verified"
    ]
@@ -1607,7 +1395,25 @@
    "protocol": "vless",
    "country": "HK",
    "entry": "HK",
-   "runner": 717,
+   "runner": 664,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "6637a146428e8b4bc481d7a7",
+   "protocol": "vless",
+   "country": "KR",
+   "entry": "KR",
+   "runner": 676,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1622,11 +1428,11 @@
    ]
   },
   {
-   "id": "460a35c220abe0cfc6d390f5",
+   "id": "dd3392aae1fbb83a526805f8",
    "protocol": "vless",
-   "country": "IT",
-   "entry": "UA",
-   "runner": 722,
+   "country": "CH",
+   "entry": "GB",
+   "runner": 682,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1635,6 +1441,174 @@
     "all",
     "fast",
     "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "bccc0708da2286a2a325a197",
+   "protocol": "vless",
+   "country": "HK",
+   "entry": "HK",
+   "runner": 699,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "a7e687f9e2c3856c7191ab1b",
+   "protocol": "vless",
+   "country": "SE",
+   "entry": "SE",
+   "runner": 700,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "cba8ad0cefa74e9ef3dd3681",
+   "protocol": "vmess",
+   "country": "SE",
+   "entry": "AE",
+   "runner": 709,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "5c0d8ca77e4fec0e298c9f96",
+   "protocol": "vless",
+   "country": "CZ",
+   "entry": "CZ",
+   "runner": 710,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "560e354204516fe246e0a017",
+   "protocol": "vless",
+   "country": "JP",
+   "entry": "JP",
+   "runner": 748,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "c5e9e383e6158ac94b4b2097",
+   "protocol": "vless",
+   "country": "NL",
+   "entry": "NL",
+   "runner": 750,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "23e609b8847ac37f2ea74b71",
+   "protocol": "vless",
+   "country": "DE",
+   "entry": "DE",
+   "runner": 754,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "2a060e686ca6611b13398fbb",
+   "protocol": "vless",
+   "country": "DE",
+   "entry": "XX",
+   "runner": 764,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "bcaf533fd2c3ccbe7f2b5b2e",
+   "protocol": "vless",
+   "country": "PL",
+   "entry": "PL",
+   "runner": 768,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
     "top100",
     "verified"
    ]
@@ -1644,11 +1618,11 @@
    "protocol": "vmess",
    "country": "BR",
    "entry": "BR",
-   "runner": 753,
+   "runner": 770,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "fast",
@@ -1659,11 +1633,30 @@
    ]
   },
   {
-   "id": "9be6be62e49cec66b8fba1a9",
-   "protocol": "vmess",
-   "country": "SG",
-   "entry": "SG",
-   "runner": 759,
+   "id": "10268640308dfbfa35561245",
+   "protocol": "vless",
+   "country": "RU",
+   "entry": "XX",
+   "runner": 772,
+   "iran": {},
+   "streak": 0,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "fast",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "dd90af9dfc87f29792514a59",
+   "protocol": "vless",
+   "country": "JP",
+   "entry": "XX",
+   "runner": 780,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1672,24 +1665,59 @@
     "all",
     "fast",
     "heavy",
-    "secure",
+    "light",
     "top100",
     "verified"
    ]
   },
   {
-   "id": "fde7dc21e9aadcb3536682ca",
+   "id": "776b7a521fcfd8c2f05539b1",
+   "protocol": "vless",
+   "country": "PL",
+   "entry": "US",
+   "runner": 802,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "0e40bba9c0c3b1eb61142c6c",
+   "protocol": "vless",
+   "country": "FR",
+   "entry": "FR",
+   "runner": 804,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "ce5c7eb2e4a1034e8f003573",
    "protocol": "vless",
    "country": "DE",
    "entry": "US",
-   "runner": 781,
+   "runner": 821,
    "iran": {},
    "streak": 1,
    "checks": 1,
    "success": 1,
    "groups": [
     "all",
-    "fast",
     "heavy",
     "light",
     "top100",
@@ -1701,11 +1729,11 @@
    "protocol": "vless",
    "country": "BG",
    "entry": "BG",
-   "runner": 869,
+   "runner": 864,
    "iran": {},
-   "streak": 0,
-   "checks": 1,
-   "success": 1,
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "heavy",
@@ -1715,11 +1743,30 @@
    ]
   },
   {
-   "id": "c5e9e383e6158ac94b4b2097",
+   "id": "2978c8c6698fc5daf8d78703",
+   "protocol": "vmess",
+   "country": "HK",
+   "entry": "HK",
+   "runner": 904,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "ead47407c32563ce45d2324d",
    "protocol": "vless",
-   "country": "NL",
-   "entry": "NL",
-   "runner": 872,
+   "country": "FR",
+   "entry": "FR",
+   "runner": 910,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1733,11 +1780,30 @@
    ]
   },
   {
-   "id": "b44ffdb90f3b597b604ac17a",
+   "id": "ea15720fd175af90b6e83991",
    "protocol": "vless",
-   "country": "FR",
-   "entry": "FR",
-   "runner": 927,
+   "country": "DE",
+   "entry": "NL",
+   "runner": 914,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "secure",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "6b589a5aec638ba5656de4da",
+   "protocol": "vless",
+   "country": "DE",
+   "entry": "RU",
+   "runner": 920,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1755,11 +1821,11 @@
    "protocol": "vless",
    "country": "US",
    "entry": "JP",
-   "runner": 939,
+   "runner": 956,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "heavy",
@@ -1769,82 +1835,11 @@
    ]
   },
   {
-   "id": "81804eaec1e5ee1ea79a674b",
-   "protocol": "vmess",
-   "country": "KZ",
-   "entry": "KZ",
-   "runner": 941,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "268238263542b8831a3edf20",
+   "id": "bc528fb5dd255eeb3a1fb5a7",
    "protocol": "vless",
-   "country": "TR",
-   "entry": "TR",
-   "runner": 966,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "1861a04bd9954ffa418822bf",
-   "protocol": "vless",
-   "country": "SG",
+   "country": "DE",
    "entry": "XX",
-   "runner": 1010,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "9243d7ad36fd89adb73a2125",
-   "protocol": "vless",
-   "country": "SG",
-   "entry": "XX",
-   "runner": 1020,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "7d3e4054c2cf47931acc4cb8",
-   "protocol": "vmess",
-   "country": "US",
-   "entry": "XX",
-   "runner": 1406,
+   "runner": 960,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1859,11 +1854,11 @@
    ]
   },
   {
-   "id": "560e354204516fe246e0a017",
+   "id": "e6f3f7825efaac89e816c0f8",
    "protocol": "vless",
-   "country": "JP",
+   "country": "US",
    "entry": "JP",
-   "runner": 1466,
+   "runner": 994,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1872,33 +1867,15 @@
     "all",
     "heavy",
     "light",
-    "top100",
     "verified"
    ]
   },
   {
-   "id": "df07b8928cc5705cdc1e8826",
+   "id": "8eef7d5fabd34946d8dbc677",
    "protocol": "vless",
    "country": "DE",
-   "entry": "DE",
-   "runner": 1633,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "8460644bb9089397c7844062",
-   "protocol": "vless",
-   "country": "US",
    "entry": "US",
-   "runner": 1752,
+   "runner": 1024,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1912,50 +1889,15 @@
    ]
   },
   {
-   "id": "bccc0708da2286a2a325a197",
+   "id": "1861a04bd9954ffa418822bf",
    "protocol": "vless",
-   "country": "HK",
-   "entry": "HK",
-   "runner": 2321,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "heavy",
-    "light",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "a5932b8388d974194c7b4dff",
-   "protocol": "vless",
-   "country": "US",
-   "entry": "US",
-   "runner": 2695,
-   "iran": {},
-   "streak": 1,
-   "checks": 1,
-   "success": 1,
-   "groups": [
-    "all",
-    "heavy",
-    "top100",
-    "verified"
-   ]
-  },
-  {
-   "id": "a2bfe29769d0d459d36bc802",
-   "protocol": "vless",
-   "country": "JP",
+   "country": "SG",
    "entry": "XX",
-   "runner": 2739,
+   "runner": 1045,
    "iran": {},
    "streak": 1,
-   "checks": 1,
-   "success": 1,
+   "checks": 2,
+   "success": 2,
    "groups": [
     "all",
     "heavy",
@@ -1969,7 +1911,25 @@
    "protocol": "vless",
    "country": "DE",
    "entry": "XX",
-   "runner": 3684,
+   "runner": 1061,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "3022abcf31b335be36537661",
+   "protocol": "vless",
+   "country": "DE",
+   "entry": "XX",
+   "runner": 1065,
    "iran": {},
    "streak": 1,
    "checks": 1,
@@ -1978,6 +1938,142 @@
     "all",
     "heavy",
     "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "5e6a31ec9a83cd48809a2e1a",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 1120,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "effd746f27a405aab70f50cc",
+   "protocol": "vless",
+   "country": "ZA",
+   "entry": "ZA",
+   "runner": 1235,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "heavy",
+    "top100",
+    "verified"
+   ]
+  },
+  {
+   "id": "9243d7ad36fd89adb73a2125",
+   "protocol": "vless",
+   "country": "SG",
+   "entry": "XX",
+   "runner": 1305,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "verified"
+   ]
+  },
+  {
+   "id": "069b555e516bff29da914aff",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 1421,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "heavy",
+    "verified"
+   ]
+  },
+  {
+   "id": "de7c9b1d874fb286d3322972",
+   "protocol": "vless",
+   "country": "SG",
+   "entry": "US",
+   "runner": 1686,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "verified"
+   ]
+  },
+  {
+   "id": "8460644bb9089397c7844062",
+   "protocol": "vless",
+   "country": "US",
+   "entry": "US",
+   "runner": 1725,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "verified"
+   ]
+  },
+  {
+   "id": "5aa2a24b4d29e75a400fae9d",
+   "protocol": "vless",
+   "country": "SG",
+   "entry": "XX",
+   "runner": 1924,
+   "iran": {},
+   "streak": 1,
+   "checks": 1,
+   "success": 1,
+   "groups": [
+    "all",
+    "heavy",
+    "light",
+    "verified"
+   ]
+  },
+  {
+   "id": "4e6b85e5a4758728c3466df8",
+   "protocol": "vless",
+   "country": "CO",
+   "entry": "CO",
+   "runner": 2028,
+   "iran": {},
+   "streak": 1,
+   "checks": 2,
+   "success": 2,
+   "groups": [
+    "all",
+    "heavy",
     "verified"
    ]
   }
