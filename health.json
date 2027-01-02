@@ -1,15 +1,15 @@
 {
- "at": 1798860843,
+ "at": 1798889625,
  "status": "ok",
  "stats": {
   "sources_ok": 2,
-  "unsupported_or_invalid": 1846,
-  "duplicates": 71,
-  "unique": 2388,
+  "unsupported_or_invalid": 1773,
+  "duplicates": 69,
+  "unique": 2555,
   "tested": 120,
-  "TimeoutError": 13,
-  "converted": 89
+  "TimeoutError": 16,
+  "converted": 79
  },
- "verified": 107,
+ "verified": 104,
  "version": "0.1.1"
 }
